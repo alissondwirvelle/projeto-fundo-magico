@@ -1,7 +1,5 @@
 # 🎨 Fundo Mágico
 
-![Fundo Mágico](https://img.shields.io/badge/Projeto-Fundo%20Mágico-blueviolet)
-![Tecnologia](https://img.shields.io/badge/Tecnologia-IA%20Generativa-brightgreen)
 
 ## 📖 Sobre o Projeto
 
